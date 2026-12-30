@@ -6,3 +6,5 @@ __pycache__/
 notebooks/catsvsdogs/
 notebooks/test/
 notebooks/train/
+notebooks/aug/
+notebooks/mydir/
